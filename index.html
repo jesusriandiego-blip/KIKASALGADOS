@@ -63,8 +63,16 @@
 </div>
 
 <script>
-    // CONFIGURAÇÃO DO SEU FIREBASE AQUI
-    const firebaseConfig = { apiKey: "SUA_API_KEY", authDomain: "SEU_DOMAIN", projectId: "SEU_PROJECT_ID", storageBucket: "SEU_BUCKET", messagingSenderId: "SEU_ID", appId: "SEU_APP_ID" };
+    // CONFIGURAÇÃO DO FIREBASE ATUALIZADA COM SUAS CHAVES REAIS
+    const firebaseConfig = { 
+        apiKey: "AIzaSyDxQTn84d5DjSsRNwDSKEm4Th6AVFTsQ5A", 
+        authDomain: "kika-salgados.firebaseapp.com", 
+        projectId: "kika-salgados", 
+        storageBucket: "kika-salgados.firebasestorage.app", 
+        messagingSenderId: "439289407456", 
+        appId: "1:439289407456:web:786d1e887ce347bc016d85" 
+    };
+    
     firebase.initializeApp(firebaseConfig);
     const db = firebase.firestore();
 
